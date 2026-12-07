@@ -1568,14 +1568,6 @@ symbolText.className =
 symbolText.textContent =
     symbol;
 
-// Live colour indicator based on the CURRENT range.
-// Green notification when stock moves out
-// of its originally assigned change % range.
-if (assignments[symbol]?.rangeChanged) {
-    symbolText.style.backgroundColor = "#22c55e";
-    symbolText.style.borderRadius = "3px";
-    symbolText.style.padding = "2px 4px";
-}
 
 
             symbolContainer.appendChild(
